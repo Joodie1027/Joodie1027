@@ -1,4 +1,4 @@
-# Juan Dela Cruz
+# Christian Jude Plasencia
 
 **BS Information Technology · Coding & Database Management**
 
